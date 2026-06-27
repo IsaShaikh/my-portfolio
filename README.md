@@ -1,0 +1,2 @@
+# 🛡️ The Immutable Sandbox | Isa Shaikh
+Welcome to my independent digital node. This repository hosts my custom-built portfolio, engineered to be a cyber-resilient, interactive showcase of my full-stack and AI capabilities. Booting via a Linux forensic sequence and rendered with Next.js & Framer Motion.
